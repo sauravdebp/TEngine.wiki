@@ -19,6 +19,7 @@ It's all pretty simple HTML except for the `<span binding-path="username"></span
 
 Now we'll write some JavaScript to bind data to the view. For that we need a data model to begin with. A data model is simply a JavaScript object. We convert this data model into what we call a binding model using `var bm = TEngine.createBindingModel(dataModel);` Once we have our binding model we can use it to bind the data to out view by calling `TEngine.bindModel(bm)`.
 
+    //main.js
     var dataModel = {
         username: "Saurav Deb Purkayastha"
     }
