@@ -26,3 +26,5 @@ Now we'll write some JavaScript to bind data to the view. For that we need a dat
 
     var bm = TEngine.createBindingModel(dataModel);
     TEngine.bindModel(bm);
+
+Now, before proceeding let's take a closer look at the binding model we created using the `createBindingModel()` function. From here on I'll refer to the binding model as BM. So, the BM is essentially our interface into the view. Suppose, we want to change the username from *"Saurav Deb Purkayastha"* to *"Deb is awesome"*. We could of course do `dataModel.username = "Deb is awesome"`. But, that will only change the our data model. It won't update the view with the new username. That's where the BM comes into play. We use the variable `bm` which is our binding model in this example and write `bm.username("Deb is awesome")`. You can try it out in your browser's console. You'll see that the view will get updated with the new username. One more thing happens however. Type in dataModel.username in the console. You'll see that the data model also got update with the new value. So, the BM is essentially a bridge between the view and your data model.
