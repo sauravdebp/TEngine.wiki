@@ -49,3 +49,5 @@ At this point you might be thinking that the binding model is in a way the C of 
         <script src="main.js"></script>
     </body>
     </html>
+
+*--IN PROGRESS--*
