@@ -1,5 +1,5 @@
 # T-Engine
-T-Engine is a framework/library for easily applying MVC/MVVM techniques to web apps.
+T-Engine is a JavaScript library for easily applying MVC/MVVM techniques to web apps.
 
 # Getting Started - First App
 Let's create our html page first which in MVC/MVVM terms is the View. Note that jQuery is a prerequisite for the framework. So do include that in your views.
