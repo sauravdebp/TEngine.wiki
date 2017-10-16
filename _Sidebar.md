@@ -11,3 +11,7 @@
 [[Binding to Arrays]]
 
 [[Templates]]
+
+[[Binding Aliases]]
+
+[[Photo Carousel Example]]
