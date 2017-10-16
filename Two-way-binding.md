@@ -1,6 +1,5 @@
-
 # Two way binding
-
+Now let's try to change the username using a html textbox. The JavaScript code remains the same. We just introduce a input textbox in the view with Two Way binding. Take a look at the html -
 
     <html>
     <head>
@@ -16,4 +15,5 @@
     </body>
     </html>
 
+There are two new things in the above html - *binding-mode* and *{binding-path}*. *binding-mode* as the name suggests means that we want two way binding on the node. So any changes from the view to the bound data would also update the underlying binding model and effectively the data model.
 *--IN PROGRESS--*
