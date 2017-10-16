@@ -7,3 +7,7 @@
 [[Two Way binding]]
 
 [[Two Way binding - Update Events]]
+
+[[Binding to Arrays]]
+
+[[Templates]]
