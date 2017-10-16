@@ -1,1 +1,1 @@
-[[Getting Started First App]]
+[[Getting Started - First App]]
