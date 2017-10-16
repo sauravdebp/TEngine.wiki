@@ -12,6 +12,6 @@
 
 [[Templates]]
 
-[[Binding Aliases & Source Modifiers]]
+[[Binding Aliases and Source Modifiers]]
 
 [[Photo Carousel Example]]
