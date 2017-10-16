@@ -31,23 +31,7 @@ Now run this html in your favourite browser (as long as it is Chrome. P.S. not t
 
 Now, before proceeding let's take a closer look at the binding model we created using `TEngine.createBindingModel()` function. From here on I'll refer to the binding model as BM. So, the BM is essentially our interface into the view. Suppose, we want to change the username from *"Saurav Deb Purkayastha"* to *"Deb is awesome"*. We could of course write `dataModel.username = "Deb is awesome"`. But, that will only change our data model. It won't update the view with the new username. That's where the BM comes into play. We use the variable `bm` which is our binding model in this example and write `bm.username("Deb is awesome")`. You can try it out in your browser's console. You'll see that the view will get updated with the new username. One more thing happens however. Type in dataModel.username in the console. You'll see that the data model also got updated with the new username value. So, the BM is essentially a bridge between the view and your data model. And, you can of course also use the BM to read your data model. So you can write `bm.username()` and it will return the current value of username.
 
+    bm.username();  //To read value of username
+    bm.username("Deb is awesome");  //To set value of username
+
 At this point you might be thinking that the binding model is in a way the C of MVC or VM of MVVM. So to make it clear it is not. The binding model is a simple structure that enables you to update or read data binded to the View easily while keeping the data model in sync.
-
-# Two way binding
-
-
-    <html>
-    <head>
-        <title>T-Engine Hello World</title>
-        <script src="/jquery-3.2.1.min.js"></script>
-        <script src="/TemplateEngine.js"></script>
-    </head>
-    <body>
-        Enter username : <input type="text" binding-path="username" binding-mode="TwoWay"
-                                value="{binding-path}"/>
-        Welcome to our first T-Engine App <span binding-path="username"></span>
-        <script src="main.js"></script>
-    </body>
-    </html>
-
-*--IN PROGRESS--*
