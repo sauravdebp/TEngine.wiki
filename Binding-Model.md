@@ -55,6 +55,6 @@ Straight to business, you'll access the elements of username array as `bm.userna
 
     var obj = {0: "A", 1: "B", 2: "C"}
 
-You can't access the values in obj as obj.0 or obj.1 - that's simply not correct syntax. You'll have to write obj[0], obj[1] or obj[2]. Now coming back to `bm.usernames()`. Does `bm.usernames()[0]` now make sense? We access our array's TEngineBM object using `bm.usernames()`, and get the getter setter function for the first element in the *usernames* array by typing `bm.usernames()[0]`. So `bm.usernames()[0]()` gives the value of the first element in the array. And `bm.usernames()[0]("Some Value") sets the value of the first element in the array.
+You can't access the values in obj as obj.0 or obj.1 - that's simply not correct syntax. You'll have to write obj[0], obj[1] or obj[2]. Now coming back to `bm.usernames()`. Does `bm.usernames()[0]` now make sense? We access our array's TEngineBM object using `bm.usernames()`, and get the getter setter function for the first element in the *usernames* array by typing `bm.usernames()[0]`. So `bm.usernames()[0]()` gives the value of the first element in the array. And `bm.usernames()[0]("Some Value")` sets the value of the first element in the array.
 
 That's pretty much all that I feel is essential to know about the binding model for the further sections. Make sure you understand this properly and get an intuition for how this works as that would be required to properly understand the next sections.
