@@ -42,3 +42,19 @@ Now our data model contains an *user* object which contains the `username` field
 You could then write `bm.user(newUser);` and it would set this *newUser* object to *user*. If you then check your data model you will see it contains the details of *newUser* now. Now, there is a slight difference internally when you write `bm.user(newUser)` and when you write `bm.user().username(newUser.username)`. In the first case, *newUser* is converted to a TEngineBM object such that when you write `bm.user()` you'll get a TEngineBM object instead of the newUser object as is. But, in the second case the value of *newUser.username* which is a primitive value is used as it is. So when you write `bm.user().username()` you get *newUser.username* as it is.
 
 Another thing that you could have assigned to `bm.user()` is a TEngineBM object instead of a regular JavaScript object like *newUser*. In that case the TEngineBM object is not futher converted to another TEngineBM object encapsulating the original TEngineBM object. The TEngineBM object is used as it is.
+
+Till now we haven't talked about arrays. Well, let's see an example for arrays. We'll begin with a simple one -
+
+    var dataModel = {
+        usernames: ["sauravdebp", "debisawesome", "kusa4indigeek"]
+    }
+
+    var bm = TEngine.createBindingModel(dataModel);
+
+Straight to business, you'll access the elements of username array as `bm.usernames()[0]()`, `bm.usernames()[1]()` and `bm.usernames()[2]()`. Confusing?? Let's break it down and look at it one by one. As I mentioned earlier TEngine will convert all JavaScript objects into TEngineBM objects. Arrays are objects too and therefore they will also be converted into TEngineBM objects. So, *bm.usernames()* will give a TEngineBM object. Check the prototype for *bm.usernames()* by typing `bm.usernames().__proto__`. You'll see it has keys as 0, 1 and 2. Check out the JavaScript object below -
+
+    var obj = {0: "A", 1: "B", 2: "C"}
+
+You can't access the values in obj as obj.0 or obj.1 - that's simply not correct syntax. You'll have to write obj[0], obj[1] or obj[2]. Now coming back to `bm.usernames()`. Does `bm.usernames()[0]` now make sense? We access our array's TEngineBM object using `bm.usernames()`, and get the getter setter function for the first element in the *usernames* array by typing `bm.usernames()[0]`. So `bm.usernames()[0]()` gives the value of the first element in the array. And `bm.usernames()[0]("Some Value") sets the value of the first element in the array.
+
+That's pretty much all that I feel is essential to know about the binding model for the further sections. Make sure you understand this properly and get an intuition for how this works as that would be required to properly understand the next sections.
