@@ -4,6 +4,8 @@
 
 [[Binding Model]]
 
+[[One Way binding]]
+
 [[Two Way binding]]
 
 [[Two Way binding - Update Events]]
